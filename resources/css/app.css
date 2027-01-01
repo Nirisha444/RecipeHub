@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* RecipeHub — Soft White & Muted Mustard */
+
+:root {
+    --rh-white: #FFFFFF;
+    --rh-background: #FAF9F5;
+    --rh-cream: #F1EBDD;
+    --rh-pale-gold: #DCCB9E;
+    --rh-mustard: #B69A54;
+    --rh-deep-mustard: #806B36;
+    --rh-text: #34312B;
+    --rh-muted: #898174;
+    --rh-border: #EAE4D7;
+}
+
+html,
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: var(--rh-background);
+    color: var(--rh-text);
+    letter-spacing: -0.01em;
+}
+
+body {
+    margin: 0;
+}
+
+input,
+textarea,
+select {
+    color: var(--rh-text);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline-color: var(--rh-mustard);
+}
+
+button,
+a {
+    transition: all 0.2s ease;
+}
